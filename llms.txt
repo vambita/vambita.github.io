@@ -1,0 +1,14 @@
+# Vambita Solutions
+
+> We are an ERP consultancy & custom software development partner for your organisation.
+
+Base URL: https://vambita.com/
+
+## Links
+
+- [Website](https://vambita.com/): the home page of Vambita Solutions
+- [GitHub](https://github.com/vambita/)
+- [LinkedIn](https://www.linkedin.com/company/vambita-solutions/)
+- [Email](mailto:solution@vambita.com)
+- [Privacy](https://static.vmbt.app/privacy.html)
+- [Terms](https://static.vmbt.app/terms.html)
