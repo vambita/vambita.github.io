@@ -4,11 +4,65 @@
 
 Base URL: https://vambita.com/
 
-## Links
+## Services
 
-- [Website](https://vambita.com/): the home page of Vambita Solutions
-- [GitHub](https://github.com/vambita/)
+- [ERPNext Consulting](https://vambita.com/services/erpnext-consulting/): We set up ERPNext, an open source ERP system, adapt it to your accounting and manufacturing processes, and connect it to WhatsApp.
+  - ERPNext: Requirements, setup, customisation, deployment and support.
+  - Accounting: Chart of accounts, invoicing, payments, taxes and financial reports.
+  - Manufacturing: Bills of materials, work orders, production planning and stock.
+  - WhatsApp integration: Send quotations, invoices, order updates and reminders from ERPNext through WhatsApp, and keep the replies with the customer record.
+- [Software Development](https://vambita.com/services/software-development/): We design and build custom software, from the architecture to production.
+  - Architecture: Microservices, integration and cloud infrastructure, designed to be reliable and to scale.
+  - Spec-driven development: We agree on a written specification first. It then guides the code, the tests and the AI tools that we use.
+- [Modernisation](https://vambita.com/services/modernisation/): We move existing systems to the cloud and add AI where it is useful.
+  - Cloud migration and modernisation: Containers, Kubernetes, framework upgrades, infrastructure as code and automated delivery.
+  - AI-driven applications: Semantic search, retrieval-augmented generation (RAG) and secure chat over your own data.
+- [Mobile Apps](https://vambita.com/services/mobile-apps/): We build cross-platform apps for Android and iOS with Flutter and Kotlin Multiplatform.
+  - Flutter: One codebase for the whole app, with the same interface on Android and iOS.
+  - Kotlin Multiplatform: Shared business logic, with a native interface where you need one.
+- [E-Commerce](https://vambita.com/services/e-commerce/): We set up online stores and connect them to the systems that you already have.
+  - Setup: Store configuration, products, payments and delivery.
+  - Integration with legacy systems: Orders, stock, prices and customers, kept in step between your store and your existing systems.
+- [Bring Your Idea](https://vambita.com/services/bring-your-idea/): Bring us your idea for software, cloud, data or AI, and we will help you find out if it can work and how to build it.
+  - Idea review: We discuss the problem, the users and how the idea would make or save money.
+  - Technical feasibility: We tell you which technology fits, what the risks are, and what is possible today.
+  - Prototype: If the idea looks good, we build a small working version that you can show to users or investors.
+  - Plan to build: A written specification and the steps to take the idea to production.
+
+## About
+
+Together we bring 40 years of combined experience in building software for the financial
+services, e-commerce and automotive industries.
+
+We have led cross-functional teams, and worked with engineers and business
+stakeholders to turn requirements into software that runs reliably in production.
+Today that includes AI solutions and cloud platforms as well as enterprise
+applications.
+
+### Where our experience comes from
+
+- Automotive: AI solutions on AWS, cloud platforms on Kubernetes and Azure, product lifecycle management, and vehicle ordering services.
+- Banking and trading: International trade and transaction processing, trading platforms, messaging and production support.
+- ERP: Requirements, customisation, deployment and maintenance of open source ERP systems.
+- Identity and security: Identity and access management, single sign-on and automated access workflows.
+
+### What we work with
+
+- Languages: Java, Golang, Python, TypeScript and Dart.
+- Frameworks: Spring Boot, Jakarta EE, Quarkus, Django, Frappe, Angular and Flutter.
+- Cloud: Kubernetes, OpenShift, AWS, Azure, Terraform, Ansible, FluxCD and ArgoCD.
+- Data and integration: Postgres, Oracle, SQL Server, MariaDB, Kafka, IBM MQ and OpenSearch.
+
+### Certified skills
+
+- Kubestronaut: All five Kubernetes certifications: KCNA, KCSA, CKAD, CKA and CKS.
+- Cloud: Microsoft Certified Azure Fundamentals and HashiCorp Certified Terraform Associate.
+- Java: Oracle Certified Programmer and Business Component Developer.
+
+## Contact
+
+- Email: solution@vambita.com
+- Phone: +27 87 802 7498
+- Locations: Harare, Zimbabwe; Pretoria, Gauteng; Betty's Bay, Western Cape
 - [LinkedIn](https://www.linkedin.com/company/vambita-solutions/)
-- [Email](mailto:solution@vambita.com)
-- [Privacy](https://static.vmbt.app/privacy.html)
-- [Terms](https://static.vmbt.app/terms.html)
+- [GitHub](https://github.com/vambita/)

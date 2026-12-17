@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.1667 4.3156 101.8733 101.8644">
+<linearGradient id="d" x1="-11.379" x2="70.302" y1="92.369" y2="10.687" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C757BC" offset=".10753" />
+<stop stop-color="#D0609A" offset=".21383" />
+<stop stop-color="#E1725C" offset=".42537" />
+<stop stop-color="#EE7E2F" offset=".60485" />
+<stop stop-color="#F58613" offset=".74303" />
+<stop stop-color="#F88909" offset=".82323" />
+</linearGradient>
+<polygon points="51.312 4.3156 0.16667 58.102 0.16667 106.18 51.239 55.023 102.04 4.3156" fill="url(#d)" />
+<linearGradient id="f" x1="36.096" x2="79.126" y1="121.15" y2="78.116" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0095D5" offset=".09677" />
+<stop stop-color="#238AD9" offset=".30073" />
+<stop stop-color="#557BDE" offset=".62106" />
+<stop stop-color="#7472E2" offset=".86432" />
+<stop stop-color="#806EE3" offset="1" />
+</linearGradient>
+<polygon points="0.1667 106.18 51.239 55.023 102.04 106.18" fill="url(#f)" />
+<linearGradient id="e" x1="-4.5056" x2="33.105" y1="35.881" y2="-1.7296" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0095D5" offset=".09677" />
+<stop stop-color="#238AD9" offset=".30073" />
+<stop stop-color="#557BDE" offset=".62106" />
+<stop stop-color="#7472E2" offset=".86432" />
+<stop stop-color="#806EE3" offset="1" />
+</linearGradient>
+<polygon points="0.16672 4.3157 51.313 4.3157 0.16672 58.102" fill="url(#e)" />
+</svg>
