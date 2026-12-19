@@ -1,49 +1,96 @@
 # Vambita Solutions
 
-> We are an ERP consultancy & custom software development partner for your organisation.
+> ERPNext consultancy, custom software, mobile apps, e-commerce, cloud and security, data and AI, and project management for your organisation.
 
 Base URL: https://vambita.com/
 
 ## Services
 
-- [ERPNext Consulting](https://vambita.com/services/erpnext-consulting/): We set up ERPNext, an open source ERP system, adapt it to your accounting and manufacturing processes, and connect it to WhatsApp.
+- [ERPNext Consulting](https://vambita.com/services/erpnext-consulting/): We set up ERPNext, an open source ERP system, and adapt it to your accounting and manufacturing processes. We also offer WhatsApp integration, so your customers can reach you and you can serve them seamlessly.
   - ERPNext: Requirements, setup, customisation, deployment and support.
   - Accounting: Chart of accounts, invoicing, payments, taxes and financial reports.
   - Manufacturing: Bills of materials, work orders, production planning and stock.
+  - ERP selection: We compare the way you work with what ERP systems offer, and tell you if ERPNext is the right choice.
+  - Integration and training: Connections to payroll and banking systems, and training for your users.
   - WhatsApp integration: Send quotations, invoices, order updates and reminders from ERPNext through WhatsApp, and keep the replies with the customer record.
-- [Software Development](https://vambita.com/services/software-development/): We design and build custom software, from the architecture to production.
+- [Software Development](https://vambita.com/services/software-development/): We design and build custom software and take it live. If you prefer, we handle everything as a turnkey service.
+  - Turnkey solutions: You get software that is ready to use. We take care of the analysis, design, development, hosting, training and support.
+  - Business analysis: We model your processes and write down the requirements before we build.
   - Architecture: Microservices, integration and cloud infrastructure, designed to be reliable and to scale.
-  - Spec-driven development: We agree on a written specification first. It then guides the code, the tests and the AI tools that we use.
-- [Modernisation](https://vambita.com/services/modernisation/): We move existing systems to the cloud and add AI where it is useful.
+  - Spec-driven development: We agree on a written specification first. The code, the tests and our AI tools all follow it.
+- [Project Management](https://vambita.com/services/project-management/): We plan and run technology projects, or deliver the whole project for you as a turnkey service.
+  - Turnkey delivery: One team takes the project from requirements to a working system. That includes planning, suppliers, build, testing, training and handover.
+  - Agile and PRINCE2: We use the method that fits the project, with clear control of scope, time, cost and risk.
+  - Business analysis: Requirements, process models and a business case that everyone agrees on before the work starts.
+  - Digital transformation: We replace paper and disconnected systems, and train people so that they use the new way of working.
+- [Modernisation & Security](https://vambita.com/services/modernisation/): We move your existing systems to the cloud, secure them, and add AI where it is useful.
   - Cloud migration and modernisation: Containers, Kubernetes, framework upgrades, infrastructure as code and automated delivery.
   - AI-driven applications: Semantic search, retrieval-augmented generation (RAG) and secure chat over your own data.
+  - Cybersecurity: Identity and access management, single sign-on, network security and Kubernetes security.
+  - IT governance: IT strategy, policies and service management, based on ITIL and COBIT.
+  - Infrastructure: Azure administration, and upgrades of data centres and networks.
+- [Data, Analytics & AI](https://vambita.com/services/data-analytics/): We bring your data together in one place, build reports that people use, and train AI models on it.
+  - Data warehouses: Data from your ERP, finance and other systems, combined in one reliable place.
+  - Data pipelines with AWS Glue: Automated jobs that collect, clean and combine data from your systems, and a catalogue that shows what data you have.
+  - Dashboards and reports: Power BI dashboards that give managers their figures without manual spreadsheets.
+  - LLM training on AWS: We prepare your data, then train and fine-tune large language models (LLMs) with Amazon Bedrock and SageMaker AI, and test the results.
+  - Data governance: Clear rules for who owns the data, who can use it and how its quality is checked.
+  - Database administration: Design, tuning, migration and support of SQL Server, Azure SQL, Oracle and Postgres databases.
+- [Finance & Insurance Systems](https://vambita.com/services/finance-insurance-systems/): We build, implement and integrate systems for banks, insurers and other financial services companies.
+  - Insurance administration: Life, health and funeral insurance systems, including policies, agent commissions and accounting.
+  - IFRS 17: Process modelling, data and system implementation for the insurance contracts standard.
+  - Banking and payments: Integration with core banking, real-time settlement (RTGS), mobile payments and payroll systems.
+  - Trading and investments: Trade finance, stockbroking, fund management and trading platforms.
+  - Finance and accounting: ERPNext and other accounting systems for financial services companies, from selection to go-live.
 - [Mobile Apps](https://vambita.com/services/mobile-apps/): We build cross-platform apps for Android and iOS with Flutter and Kotlin Multiplatform.
   - Flutter: One codebase for the whole app, with the same interface on Android and iOS.
   - Kotlin Multiplatform: Shared business logic, with a native interface where you need one.
-- [E-Commerce](https://vambita.com/services/e-commerce/): We set up online stores and connect them to the systems that you already have.
+  - Firebase: Sign-in, push notifications, data sync and crash reports, without your own servers.
+- [E-Commerce](https://vambita.com/services/e-commerce/): We set up online stores and connect them to the systems you already have.
   - Setup: Store configuration, products, payments and delivery.
-  - Integration with legacy systems: Orders, stock, prices and customers, kept in step between your store and your existing systems.
-- [Bring Your Idea](https://vambita.com/services/bring-your-idea/): Bring us your idea for software, cloud, data or AI, and we will help you find out if it can work and how to build it.
-  - Idea review: We discuss the problem, the users and how the idea would make or save money.
-  - Technical feasibility: We tell you which technology fits, what the risks are, and what is possible today.
-  - Prototype: If the idea looks good, we build a small working version that you can show to users or investors.
-  - Plan to build: A written specification and the steps to take the idea to production.
+  - Integration with legacy systems: Orders, stock, prices and customers stay the same in your store and your existing systems.
+- [Bring Your Idea](https://vambita.com/services/bring-your-idea/): You bring the idea. We bring it to life.
+  - Idea review: We look at who would use it, what it would cost and which technology it needs. Then we tell you honestly if it can work.
+  - Prototype: We build a small working version that you can show to users or investors.
+  - Build and launch: We turn the prototype into a finished product and release it to your users.
+  - Support and growth: We keep it running and improve it as more people use it.
 
 ## About
 
-Together we bring 40 years of combined experience in building software for the financial
-services, e-commerce and automotive industries.
+Vambita Solutions helps organisations choose, build and run the software they depend
+on. For some that means ERPNext. For others it is a custom system, a mobile app, a
+secure move to the cloud, or reports and AI built on their own data.
 
-We have led cross-functional teams, and worked with engineers and business
-stakeholders to turn requirements into software that runs reliably in production.
-Today that includes AI solutions and cloud platforms as well as enterprise
-applications.
+Our three senior team members each have 20 years of software experience, 60 years
+between us. We have built and delivered software for the banking, insurance,
+e-commerce and automotive industries, and we have worked as engineers, architects,
+project managers and IT managers. That is why we understand the business as well as the
+technology.
+
+You can hire us for one part of a project, or give us all of it as a turnkey service.
+Either way, we start with how you work today and agree on a written specification. We
+use AI agents at every step, and our own people review the work and answer for the
+result.
+
+### What we can do for you
+
+- ERPNext Consulting: Selection, setup, customisation and support of ERPNext, with accounting, manufacturing and WhatsApp.
+- Software Development: Custom software from the specification to production, also as a turnkey service.
+- Project Management: Agile and PRINCE2 projects, managed for you or delivered as a turnkey service.
+- Modernisation & Security: Cloud migration, AI-driven applications, cybersecurity and IT governance.
+- Data, Analytics & AI: Data warehouses and pipelines, Power BI dashboards and LLM training on AWS.
+- Finance & Insurance Systems: Insurance administration, IFRS 17, banking, payments and trading systems.
+- Mobile Apps: Apps for Android and iOS with Flutter and Kotlin Multiplatform.
+- E-Commerce: Online stores connected to the systems you already have.
+- Bring Your Idea: We bring your idea to life, from the first sketch to a working product.
 
 ### Where our experience comes from
 
 - Automotive: AI solutions on AWS, cloud platforms on Kubernetes and Azure, product lifecycle management, and vehicle ordering services.
 - Banking and trading: International trade and transaction processing, trading platforms, messaging and production support.
-- ERP: Requirements, customisation, deployment and maintenance of open source ERP systems.
+- Insurance: Life, health and funeral insurance systems, IFRS 17, agent commissions and regulatory projects.
+- ERP: Requirements, customisation, deployment and maintenance of open source and commercial ERP systems.
+- Digital transformation: Cloud migration, data management, business intelligence and system replacement programmes.
 - Identity and security: Identity and access management, single sign-on and automated access workflows.
 
 ### What we work with
@@ -51,18 +98,22 @@ applications.
 - Languages: Java, Golang, Python, TypeScript and Dart.
 - Frameworks: Spring Boot, Jakarta EE, Quarkus, Django, Frappe, Angular and Flutter.
 - Cloud: Kubernetes, OpenShift, AWS, Azure, Terraform, Ansible, FluxCD and ArgoCD.
-- Data and integration: Postgres, Oracle, SQL Server, MariaDB, Kafka, IBM MQ and OpenSearch.
+- Data and integration: Postgres, Oracle, SQL Server, MariaDB, Power BI, AWS Glue, Kafka, IBM MQ and OpenSearch.
+- Project management: Agile, PRINCE2, business process modelling, Jira and Microsoft Project.
+- IT governance: ITIL, COBIT, data governance and IT strategy.
 
 ### Certified skills
 
 - Kubestronaut: All five Kubernetes certifications: KCNA, KCSA, CKAD, CKA and CKS.
 - Cloud: Microsoft Certified Azure Fundamentals and HashiCorp Certified Terraform Associate.
+- Data: Microsoft Certified Solutions Expert (MCSE): Data Management and Analytics, and MCSA: SQL Server 2012/2014.
+- Projects and services: Certified Agile Project Manager (IAPM), PRINCE2 Foundation and ITIL v3 Foundation.
 - Java: Oracle Certified Programmer and Business Component Developer.
 
 ## Contact
 
 - Email: solution@vambita.com
-- Phone: +27 87 802 7498
+- Phone: +27 11 440 8127; +27 21 554 1021
 - Locations: Harare, Zimbabwe; Pretoria, Gauteng; Betty's Bay, Western Cape
 - [LinkedIn](https://www.linkedin.com/company/vambita-solutions/)
 - [GitHub](https://github.com/vambita/)
